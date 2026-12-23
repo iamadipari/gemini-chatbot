@@ -13,7 +13,7 @@ A conversational AI chatbot built using Python and Google's Gemini API. This pro
 
 ## 📸 Project Screenshot
 
-![Gemini Chatbot Screenshot](screenshots/chatbot-demo.png)
+![Gemini Chatbot Screenshot](screenshots)
 
 ---
 
